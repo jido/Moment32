@@ -1,4 +1,4 @@
-# Moment
+# Moment32
 
 Moment is a format that describes a partially defined date or time, such as the time of a coming appointment in common speech.
 
@@ -24,7 +24,7 @@ h: hour (5 bit)
 m: minute (6 bit)
 ```
 
-The value 0 means the field is unset. There are other values that also don't set a value for the field but affect other fields.
+The value 0 means the field is unset.
 
 
 ### Year field
