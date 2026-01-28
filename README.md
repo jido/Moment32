@@ -138,7 +138,7 @@ Day of week = 3
 * 23:59 on 31 December 98
 
 ```
-0x31e7c000
+0x31e7c63c
 ```
 
 Year = 99 
