@@ -14,7 +14,7 @@ There is no year, month, day specified. All parts are optional in a Moment.
 The format fits in a 32 bit word with the following fields:
 
 ```
-yyyyyyyy yMMMMddd ddDDDhhh hhmmmmmm
+yyyyyyyyyMMMMdddddDDDhhhhhmmmmmm
 
 y: year (9 bit)
 M: month (4 bit)
@@ -132,3 +132,26 @@ Day = 11
 
 Day of week = 3
 : _day of week_, **Wednesday**
+
+---
+
+* 23:59 on 31 December 98
+
+```
+0x31e7c000
+```
+
+Year = 99 
+: _short year_, **98**
+
+Month = 12
+: _month of year_, **December**
+
+Day = 31 
+: _day of month_, **31**
+
+Hour = 24 
+: _hour_, **23**
+
+Minute = 60
+: _minute_, **59**
