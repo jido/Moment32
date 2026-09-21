@@ -50,7 +50,8 @@ The year can be short or long.
 
 ```
 0: unset
-1...31: day 1 to 31 of month
+1...30: day 1 to 30 of month
+31: last day of the month
 ```
 
 
@@ -135,7 +136,7 @@ Day of week = 3
 
 ---
 
-* 23:59 on 31 December 98
+* 23:59 on last day of 98
 
 ```
 0x31e7c63c
@@ -148,7 +149,7 @@ Month = 12
 : _month of year_, **December**
 
 Day = 31 
-: _day of month_, **31**
+: _day of month_, **last**
 
 Hour = 24 
 : _hour_, **23**
